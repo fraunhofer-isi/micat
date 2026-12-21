@@ -48,7 +48,7 @@ dependencies = [
 
 [project.optional-dependencies]
 lint = [
-    'pylint==4.2.0',
+    'pylint==4.2.1',
     'pylint-exit==1.2.0',
     'dill==0.4.1',
 ]
